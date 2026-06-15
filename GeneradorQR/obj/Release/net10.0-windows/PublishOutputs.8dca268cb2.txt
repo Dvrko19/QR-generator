@@ -1,0 +1,7 @@
+C:\Users\derik\Documents\Codex\GeneradorQR.exe
+C:\Users\derik\Documents\Codex\GeneradorQR.dll
+C:\Users\derik\Documents\Codex\GeneradorQR.deps.json
+C:\Users\derik\Documents\Codex\GeneradorQR.runtimeconfig.json
+C:\Users\derik\Documents\Codex\GeneradorQR.pdb
+C:\Users\derik\Documents\Codex\Gma.QrCodeNet.Encoding.dll
+C:\Users\derik\Documents\Codex\QRCoder.dll
